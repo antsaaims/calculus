@@ -226,7 +226,7 @@ plugins:
       links:
         # TODO(Antsa): replace with your real contact/office-hours link before syncing —
         # this is a placeholder so the footer isn't broken if you sync before editing it.
-        Contact / Office Hours: "mailto:REPLACE-WITH-YOUR-EMAIL@institution.edu"
+        Contact / Office Hours: "mailto:hello@antsaeducontent.com"
         SubStack newsletter: http://antsahoneywinner.substack.com/
         Visit my main website: https://www.antsaeducontent.com
     layout:
